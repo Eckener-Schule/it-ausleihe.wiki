@@ -1,5 +1,5 @@
 docker-compose.yml
-`
+````
 version: '3.3'
 
 services:
@@ -22,7 +22,7 @@ services:
     image: phpmyadmin/phpmyadmin:latest
     ports:
     - 8080:80
-`
+````
 
 Dockerfile
 `FROM php:apache-buster
