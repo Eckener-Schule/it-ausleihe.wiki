@@ -25,8 +25,9 @@ services:
 ````
 
 Dockerfile
-`FROM php:apache-buster
+````
+FROM php:apache-buster
 
 
 RUN a2enmod rewrite
-`
+````
